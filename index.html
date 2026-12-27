@@ -6,6 +6,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Ujjwal Raj - Web Developer Portfolio" />
   <title>Ujjwal Raj | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 
@@ -14,7 +17,7 @@
   <header class="navbar" id="navbar">
     <div class="nav-inner">
 
-      <a href="#home" class="nav-logo">Port<span>filio</span></a>
+      <a href="#home" class="nav-logo">Port<span>folio</span></a>
 
       <nav class="nav-links" id="navLinks">
         <a href="#home" class="nav-link">Home</a>
@@ -24,7 +27,7 @@
         <a href="#contact" class="nav-cta">Connect Me</a>
       </nav>
 
-      <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <button type="button" class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
         <span></span>
         <span></span>
         <span></span>
@@ -236,14 +239,14 @@
         <span class="section-tag">My Work</span>
         <h2 class="section-title">Featured <span>Projects</span></h2>
         <p class="section-sub">A few things I've built that I'm proud of.
-          <br> <b>Disclaimer:</b>This section is currently under development and will be updated once my projects are
+          <br> <b>Disclaimer:</b> This section is currently under development and will be updated once my projects are
           completed.
         </p>
       </div>
 
       <div class="proj-grid">
 
-        <article class="proj-card wide reveal" id="p-shopsphere">
+        <article class="proj-card wide reveal" id="p-shopsphere-1">
 
           <div class="proj-thumb">🛒</div>
 
@@ -270,8 +273,8 @@
 
 
             <div class="proj-links">
-              <a href="#" class="p-btn p-live" id="shop-live">Live Demo</a>
-              <a href="#" class="p-btn p-code" id="shop-code">GitHub</a>
+              <a href="#" class="p-btn p-live" id="shop-live-1" aria-disabled="true" title="Coming soon">Live Demo</a>
+              <a href="#" class="p-btn p-code" id="shop-code-1" aria-disabled="true" title="Coming soon">GitHub</a>
             </div>
 
           </div>
@@ -281,7 +284,7 @@
 
 
 
-        <article class="proj-card wide reveal" id="p-shopsphere">
+        <article class="proj-card wide reveal" id="p-shopsphere-2">
 
 
           <div class="proj-thumb">🛒</div>
@@ -309,21 +312,20 @@
 
 
             <div class="proj-links">
-              <a href="#" class="p-btn p-live" id="shop-live">Live Demo</a>
-              <a href="#" class="p-btn p-code" id="shop-code">GitHub</a>
+              <a href="#" class="p-btn p-live" id="shop-live-2" aria-disabled="true" title="Coming soon">Live Demo</a>
+              <a href="#" class="p-btn p-code" id="shop-code-2" aria-disabled="true" title="Coming soon">GitHub</a>
             </div>
 
           </div>
         </article>
 
+      </div>
 
+      <div class="proj-more-reveal">
+        <a href="https://github.com/UjjwalRaj2025" target="_blank" rel="noopener noreferrer" class="btn-primary">View All on GitHub</a>
+      </div>
 
-
-
-
-        <div class="proj-more-reveal">
-          <a href="https://github.com/UjjwalRaj2025" target="_blank" class="btn-primary"> View All on GitHub</a>
-        </div>
+    </div>
   </section>
 
 
@@ -350,7 +352,7 @@
         <div class="info reveal">
 
 
-          <div class="info-card" id="email">
+          <div class="info-card" id="c-email">
             <div class="icon">📩</div>
             <div>
               <p class="lbl">Email</p>
@@ -366,7 +368,7 @@
             </div>
             <div>
               <p class="lbl">Location</p>
-              <span class="val">Darbhanga,Bihar,India</span>
+              <span class="val">Darbhanga, Bihar, India</span>
             </div>
           </div>
 
@@ -374,11 +376,11 @@
           <div class="socials" id="socials">
 
 
-            <a href="https://github.com/UjjwalRaj2025" target="_blank" class="soc-btn" id="soc-gh">GitHub</a>
+            <a href="https://github.com/UjjwalRaj2025" target="_blank" rel="noopener noreferrer" class="soc-btn" id="soc-gh">GitHub</a>
             <a href="https://www.linkedin.com/in/ujjwal-raj-450125281?utm_source=share_via&utm_content=profile&utm_medium=member_android"
-              target="_blank" class="soc-btn" id="soc-gh">LinkedIn</a>
-            <a href="https://instagram.com/im______ujjwalraj?igsh=NnBvMjRocjE1MnQz" target="_blank" class="soc-btn"
-              id="soc-gh">Instagram</a>
+              target="_blank" rel="noopener noreferrer" class="soc-btn" id="soc-li">LinkedIn</a>
+            <a href="https://instagram.com/im______ujjwalraj?igsh=NnBvMjRocjE1MnQz" target="_blank" rel="noopener noreferrer" class="soc-btn"
+              id="soc-ig">Instagram</a>
             <a href="tel:+917667255571" class="soc-btn" id="soc-call">Contact Me</a>
 
 
@@ -391,19 +393,21 @@
 
 
 
-        <form class="form reveal" id="contact-form" novalidate>
+        <form class="form reveal" id="contact-form" action="https://formsubmit.co/ujjwal2007r@gmail.com" method="POST" novalidate>
+          <input type="text" name="_honey" id="honey" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <input type="hidden" name="_template" value="table" />
 
           <div class="row">
 
             <div class="group">
               <label for="name">Full Name</label>
-              <input type="text" id="name" name="name" placeholder="name" required />
+              <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required />
               <span class="err" id="name-err"></span>
             </div>
 
             <div class="group">
               <label for="email">Email</label>
-              <input type="email" id="email" name="email" placeholder="*****@email.com" required />
+              <input type="email" id="email" name="email" placeholder="you@email.com" autocomplete="email" required />
               <span class="err" id="email-err"></span>
             </div>
 
@@ -419,8 +423,7 @@
 
           <div class="group">
             <label for="message">Message</label>
-            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required>
-          </textarea>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
             <span class="err" id="message-err"></span>
           </div>
 
@@ -428,6 +431,9 @@
           <button type="submit" class="btn-primary submit" id="submit-btn">
             <span id="submit-txt">Send Message</span>
           </button>
+
+          <div class="success" id="f-success" role="status" aria-live="polite"></div>
+          <div class="form-error" id="f-error" role="alert" aria-live="assertive"></div>
         </form>
 
       </div>
@@ -440,7 +446,8 @@
   <footer class="footer">
     <div class="footer-inner">
 
-      <p class="f-copy">© 2026 Ujjwal Raj || Built with Enthuaiasm</p>
+      <p class="f-copy">© 2026 Ujjwal Raj || Built with Enthusiasm</p>
+      <a href="#home" class="f-top" aria-label="Back to top">↑</a>
     </div>
   </footer>
 
