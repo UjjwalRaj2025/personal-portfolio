@@ -1,6 +1,5 @@
 'use strict';
 
-
 const navbar   = document.getElementById('navbar');
 const navLinks = document.querySelectorAll('.nav-link');
 const sections = document.querySelectorAll('section[id]');
@@ -20,7 +19,6 @@ function onScroll() {
   }
   navLinks.forEach(l => l.classList.toggle('active', l.getAttribute('href') === `#${current}`));
 }
-
 
 const burger  = document.getElementById('hamburger');
 const navMenu = document.getElementById('navLinks');
@@ -44,7 +42,6 @@ if (burger && navMenu) {
   });
 }
 
-
 document.querySelectorAll('a[href^="#"]').forEach(a => {
   a.addEventListener('click', e => {
     const href = a.getAttribute('href');
@@ -59,9 +56,8 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
   });
 });
 
-
-const roles   = ['an Engineer', 'a Programmer', 'a Frontend Developer'];
-const tw      = document.getElementById('typewriter');
+const roles = ['an Engineer', 'a Programmer', 'a Frontend Developer'];
+const tw    = document.getElementById('typewriter');
 let ri = 0, ci = 0, del = false, paused = false;
 
 function type() {
@@ -79,7 +75,6 @@ function type() {
 }
 function pause(ms) { paused = true; setTimeout(() => { paused = false; type(); }, ms); }
 if (tw) type();
-
 
 let barsDone = false;
 
@@ -114,7 +109,6 @@ if ('IntersectionObserver' in window) {
   });
 }
 
-
 const CONTACT_EMAIL = 'ujjwal2007r@gmail.com';
 const FORM_ENDPOINT = `https://formsubmit.co/ajax/${CONTACT_EMAIL}`;
 
@@ -132,7 +126,7 @@ function setErr(id, msg) {
   if (inp) inp.classList.toggle('err', !!msg);
 }
 function clearAll() {
-  ['name','email','subject','message'].forEach(id => setErr(id, ''));
+  ['name', 'email', 'subject', 'message'].forEach(id => setErr(id, ''));
 }
 function hideBanners() {
   clearTimeout(statusTimer);
